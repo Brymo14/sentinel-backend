@@ -16,6 +16,8 @@ from app.request_id import RequestIDMiddleware
 from app.request_logging import RequestLoggingMiddleware
 from app.event_store import get_event_store
 
+import utils.transport
+import utils.session
 settings = get_settings()
 logger = logging.getLogger(__name__)
 
